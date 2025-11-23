@@ -1,0 +1,67 @@
+/*create database scoreboard;*/
+
+use scoreboard;
+
+/*create table scorecard_table(
+   player_number INT,
+   player_name varchar(18),
+   player_score INT,
+   venue_name varchar(20),
+   team_name varchar(25)
+);*/
+
+insert into scorecard_table(player_number,player_name,player_score,venue_name,team_name)
+values(45,"rohit",96,"mumbai","MI");
+
+insert into scorecard_table(player_number,player_name,player_score,venue_name,team_name)
+values(18,"kholi",102,"bangalore","RCB");
+
+insert into scorecard_table(player_number,player_name,player_score,venue_name,team_name)
+values(1,"rahul",88,"lucknow","LSG");
+
+insert into scorecard_table(player_number,player_name,player_score,venue_name,team_name)
+values(17,"pant",99,"delhi","DC");
+
+insert into scorecard_table(player_number,player_name,player_score,venue_name,team_name)
+values(96,"shreyas",150,"punjab","PBKS");
+
+select *  from scorecard_table;
+
+select * from scorecard_table where player_name = "rohit";
+   
+select player_name from scorecard_table where player_score > 40 and player_number = 18;
+  
+select player_name,team_name from scorecard_table where player_score > 75;
+
+insert into scorecard_table(player_number,player_name,player_score,venue_name,team_name)
+values(23,"ishan",45,"mumbai","MI");
+
+insert into scorecard_table(player_number,player_name,player_score,venue_name,team_name)
+values(77,"robin",13,"kolkata","KKR");
+
+insert into scorecard_table(player_number,player_name,player_score,venue_name,team_name)
+values(99,"ashwin",35,"rajasthan","RR");
+
+insert into scorecard_table(player_number,player_name,player_score,venue_name,team_name)
+values(8,"samson",87,"rajasthan","RR");
+
+insert into scorecard_table(player_number,player_name,player_score,venue_name,team_name)
+values(35,"rinku",44,"kolkata","KKR");
+
+insert into scorecard_table(player_number,player_name,player_score,venue_name,team_name)
+values(10,"arshdeep",11,"punjab","PBKS");
+
+insert into scorecard_table(player_number,player_name,player_score,venue_name,team_name)
+values(13,"faf",103,"delhi","DC");
+
+insert into scorecard_table(player_number,player_name,player_score,venue_name,team_name)
+values(71,"devilliers",101,"bangalore","RCB");
+
+select * from scorecard_table;
+
+select * from scorecard_table where team_name in ("MI","RCB","DC");
+
+select * from scorecard_table where team_name not in ("MI","RCB","DC");
+
+select * from scorecard_table where player_score between 75 and 105;
+
